@@ -1,0 +1,47 @@
+{
+  "movies": [
+    {
+      "id": "2",
+      "title": "Interstellar",
+      "year": 2014,
+      "rating": 8,
+      "poster": "",
+      "favorite": true
+    },
+    {
+      "id": "bbc6",
+      "title": "sau",
+      "year": 2002,
+      "rating": 7,
+      "poster": " http://localhost:4200/"
+    },
+    {
+      "id": "4c90",
+      "title": "dfcvgj",
+      "year": 2020,
+      "rating": 5,
+      "poster": ""
+    },
+    {
+      "id": "2d45",
+      "title": "ghhhj",
+      "year": 2022,
+      "rating": 7,
+      "poster": "https://th.bing.com/th/id/OIP.vgm8Sys9brMwR3bx_rOLwgHaEK?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3"
+    },
+    {
+      "id": "89ad",
+      "title": "bjjska",
+      "year": 2002,
+      "rating": 7,
+      "poster": "https://th.bing.com/th/id/OIP.vgm8Sys9brMwR3bx_rOLwgHaEK?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3"
+    },
+    {
+      "id": "2a99",
+      "title": "shris",
+      "year": 2002,
+      "rating": 6,
+      "poster": ""
+    }
+  ]
+}

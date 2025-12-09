@@ -1,0 +1,18 @@
+body{background:#ffe0f0;font-family:poppins;text-align:center;}
+
+h2{margin-top:30px;}
+
+.list{
+  width:70%;margin:auto;margin-top:15px;
+}
+.card{
+  background:white;padding:12px;border-radius:8px;
+  margin-top:10px;box-shadow:0 3px 8px rgba(0,0,0,.2);
+}
+.card button{
+  background:#ff4d6d;color:white;border:none;padding:6px;
+  margin-top:7px;border-radius:6px;cursor:pointer;
+}
+
+#back{margin:20px;padding:10px;background:#4b7eff;color:white;border:none;}
+

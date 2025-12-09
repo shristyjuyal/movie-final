@@ -1,0 +1,37 @@
+body{
+  background: linear-gradient(135deg,#a1c4fd,#c2e9fb);
+  font-family: Poppins;
+}
+
+.dash-box{
+  width:350px;
+  background:white;
+  padding:25px;
+  border-radius:12px;
+  text-align:center;
+  margin:100px auto;
+  box-shadow:0 8px 20px rgba(0,0,0,.2);
+  animation: pop .6s ease;
+}
+
+button{
+  width:90%;
+  padding:10px;
+  margin-top:10px;
+  border:none;
+  background:#4b7eff;
+  color:white;
+  font-size:17px;
+  border-radius:6px;
+  cursor:pointer;
+}
+button:hover{opacity:.85;}
+
+#log{background:#ff4d6d;}
+
+@keyframes pop{
+  0%{transform:scale(.8);opacity:.2;}
+  100%{transform:scale(1);opacity:1;}
+}
+
+

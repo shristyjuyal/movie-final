@@ -1,0 +1,55 @@
+<h1>🎬 Movie Library</h1>
+
+<div class="top">
+  <input type="text" placeholder="Search movies..." [(ngModel)]="search">
+  <button class="add" (click)="showAddForm=true">+ Add Movie</button>
+  <button class="dash" (click)="gotoDash()">Dashboard</button>
+  <button class="fav" (click)="gotoFav()">❤️ Favourites</button>
+</div>
+
+<!-- Add & Edit Movie Form -->
+<div class="form" *ngIf="showAddForm">
+  <input [(ngModel)]="newMovie.title" placeholder="Title">
+  <input [(ngModel)]="newMovie.year" placeholder="Year">
+  <input [(ngModel)]="newMovie.rating" placeholder="Rating">
+  <input [(ngModel)]="newMovie.poster" placeholder="Poster URL">
+
+  <button class="save" (click)="saveMovie()">Save</button>
+  <button class="cancel" (click)="cancel()">Cancel</button>
+</div>
+
+<div class="list">
+  <div class="card" *ngFor="let m of movies | movieSearch:search; let i=index">
+    <img [src]="m.poster">
+    <h3>{{m.title}}</h3>
+    <p>📅 {{m.year}} | ⭐ {{m.rating}}/10</p>
+
+    <button class="edit" (click)="edit(i)">Edit</button>
+    <button class="del" (click)="delete(i)">Delete</button>
+    <button class="fav" (click)="favourite(m)">❤️ Favourite</button>
+  </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

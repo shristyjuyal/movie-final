@@ -1,0 +1,23 @@
+.theme-toggle{
+  position: fixed;
+  bottom:15px;
+  right:15px;
+  background:#ff5f6d;
+  border:none;
+  padding:12px 18px;
+  color:white;
+  border-radius:10px;
+  font-size:16px;
+  cursor:pointer;
+  box-shadow:0 5px 15px rgba(0,0,0,.3);
+}
+.theme-toggle:hover{opacity:.9;}
+
+body.dark-mode{
+  background:#121212!important;
+  color:white!important;
+}
+.card.dark, .add-card.dark, .details.dark{
+  background:#1f1f1f!important;
+  color:#fff!important;
+}

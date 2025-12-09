@@ -1,0 +1,24 @@
+<div class="form-container">
+
+  <h2>🎬 Add New Movie</h2>
+
+  <label>Title</label>
+  <input type="text" [(ngModel)]="movie.title" placeholder="Movie Title">
+
+  <label>Year</label>
+  <input type="number" [(ngModel)]="movie.year" placeholder="YYYY">
+
+  <label>Rating</label>
+  <input type="number" [(ngModel)]="movie.rating" placeholder="Rate 1-10">
+
+  <label>Poster URL</label>
+  <input type="text" [(ngModel)]="movie.poster" placeholder="https://image.jpg">
+
+  <button class="save" (click)="save()">Save</button>
+  <button class="cancel" (click)="cancel()">Cancel</button>
+
+</div>
+
+
+
+

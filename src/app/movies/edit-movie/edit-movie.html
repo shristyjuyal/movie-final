@@ -1,0 +1,22 @@
+<div class="edit-container">
+    <h2>✏ Edit Movie</h2>
+
+    <label>Title</label>
+    <input [(ngModel)]="movie.title" type="text">
+
+    <label>Year</label>
+    <input [(ngModel)]="movie.year" type="number">
+
+    <label>Rating (1-10)</label>
+    <input [(ngModel)]="movie.rating" type="number">
+
+    <label>Poster URL</label>
+    <input [(ngModel)]="movie.poster" type="text">
+
+    <button class="save" (click)="save()">💾 Save</button>
+    <button class="cancel" (click)="router.navigate(['/movies'])">Cancel</button>
+</div>
+
+
+
+
